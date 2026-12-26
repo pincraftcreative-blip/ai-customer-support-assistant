@@ -118,15 +118,13 @@ The project uses fictional business information for training purposes and has no
 
 **Created as part of my AI Automation and Integration training.**
 
-
-
 ## 10. Project Screenshots
 
 ### Automation Workflow
-![Make.com Workflow](screenshots/workflow-overview.png)
+![Make.com Workflow](workflow-overview.png)
 
 ### Customer Review Queue
-![Google Sheets Review Queue](screenshots/review-queue.png)
+![Google Sheets Review Queue](review-queue.png)
 
 ### Testing Evidence
-![Testing Results](screenshots/testing-results.png)
+![Testing Results](testing-results.png)
